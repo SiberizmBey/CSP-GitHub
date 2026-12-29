@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const engineSelect = document.getElementById("search-engine-select");
     const engineIcon = document.getElementById("search-engine-icon");
 
-    const DEFAULT_WALLPAPER = "wpnoel.png";
+    const DEFAULT_WALLPAPER = "LoveWallpaper.png";
 
     // Arama Motoru Veritabanı
     const engineData = {
